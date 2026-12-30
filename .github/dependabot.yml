@@ -1,0 +1,36 @@
+version: 2
+updates:
+- package-ecosystem: github-actions
+  schedule:
+    interval: weekly
+    day: monday
+    timezone: America/Toronto
+  open-pull-requests-limit: 2
+  groups:
+    github-actions-security:
+      applies-to: security-updates
+      patterns:
+      - '*'
+    github-actions-all:
+      applies-to: version-updates
+      patterns:
+      - '*'
+  directory: /
+- package-ecosystem: npm
+  schedule:
+    interval: weekly
+    day: monday
+    timezone: America/Toronto
+  open-pull-requests-limit: 2
+  groups:
+    npm-security:
+      applies-to: security-updates
+      patterns:
+      - '*'
+    npm-all:
+      applies-to: version-updates
+      patterns:
+      - '*'
+  directories:
+  - /
+  - /mcp-server
