@@ -13,11 +13,11 @@
     "test:analyze": "echo '{\"method\":\"tools/call\",\"id\":\"2\",\"jsonrpc\":\"2.0\",\"params\":{\"name\":\"readiness_analyze\",\"arguments\":{}}}' | node dist/server.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.1.0"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
-    "typescript": "^5.5.0",
-    "@types/node": "^20.0.0"
+    "typescript": "^7.1.2",
+    "@types/node": "^26.6.12"
   },
   "engines": {
     "node": ">=18.0.0"
